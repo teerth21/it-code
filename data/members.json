@@ -82,7 +82,7 @@
   {
     "memberName": "KAUSHAL BHATT",
     "designation": "ASSISTANT PROGRAMMER",
-    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
+    "office": "MINING ENGINEER, MINES & GEOLOGY DEPARTMENT",
     "location": "BANSWARA, BANSWARA",
     "contactNumber": "8890340565",
     "birthday": "06-10"
@@ -250,7 +250,7 @@
   {
     "memberName": "NITIN SUTHAR",
     "designation": "ASSISTANT PROGRAMMER",
-    "office": "MINING ENGINEER, MINES & GEOLOGY DEPARTMENT",
+    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
     "location": "BANSWARA",
     "contactNumber": "9929699010",
     "birthday": "12-04"
@@ -349,7 +349,7 @@
     "office": "DOIT&C-DISTRICT OFFICE",
     "location": "BANSWARA",
     "contactNumber": "8866527085",
-    "birthday": null
+    "birthday": "11-10"
   },
   {
     "memberName": "BHARAT KUMAR CHARPOTA",
@@ -360,22 +360,6 @@
     "birthday": "10-29"
   },
   {
-    "memberName": "MEENAL DAMOR",
-    "designation": "ASSISTANT PROGRAMMER",
-    "office": "KRISHI UPAJ MANDI SAMITI, AGRICULTURE MARKETING DEPARTMENT (KARISHI UPAJ MANDI SAMITI)",
-    "location": "BANSWARA",
-    "contactNumber": "7023356984",
-    "birthday": "07-31"
-  },
-  {
-    "memberName": "NITESH KUMAR NINAMA",
-    "designation": "ASSISTANT PROGRAMMER",
-    "office": "DDW, RAJASTHAN MEDICAL SERVICES CORPORATION LIMITED",
-    "location": "BANSWARA",
-    "contactNumber": "9782683749",
-    "birthday": "05-25"
-  },
-  {
     "memberName": "KHUSHBOO BARIYA",
     "designation": "ASSISTANT PROGRAMMER",
     "office": "DEPUTY COMMISSIONER OFFICE/SUPERINTENDENT, CYBER CRIME",
@@ -383,6 +367,8 @@
     "contactNumber": "7976320047",
     "birthday": "11-02"
   },
+
+
   {
     "memberName": "YOWASH DINDOR",
     "designation": "ASSISTANT PROGRAMMER",
@@ -480,6 +466,14 @@
     "birthday": "07-20"
   },
   {
+    "memberName": "HEMANT KATIJA",
+    "designation": "ASSISTANT PROGRAMMER",
+    "office": "DDW, RAJASTHAN MEDICAL SERVICES CORPORATION LIMITED",
+    "location": "BANSWARA, BANSWARA",
+    "contactNumber": "8955901172",
+    "birthday": "04-04"
+  },
+  {
     "memberName": "JAYANTI LAL PARGI",
     "designation": "INFORMATICS ASSISTANT",
     "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
@@ -498,7 +492,7 @@
   {
     "memberName": "TARUN BHANAT",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "DTO, TRANSPORT AND ROAD SAFETY DEPARTMENT",
+    "office": "DISTRICT HQ, RAJASTHAN SC & ST FINANCE & DEVELOPMENT CO-OPERATIVE CORPORATION LTD",
     "location": "BANSWARA, BANSWARA",
     "contactNumber": "9587697918",
     "birthday": "05-05"
@@ -514,8 +508,8 @@
   {
     "memberName": "SUDHIR KUMAR DAMOR",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
-    "location": "ARTHOONA, BANSWARA",
+    "office": "DDW, RAJASTHAN MEDICAL SERVICES CORPORATION LIMITED",
+    "location": "BANSWARA, BANSWARA",
     "contactNumber": "7568911334 9079600000",
     "birthday": "07-21"
   },
@@ -530,7 +524,7 @@
   {
     "memberName": "POONAM CHAND BHABHOR",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "ELECTORAL REGISTRATION OFFICER, ELECTION DEPARTMENT",
+    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
     "location": "KUSHALGARH, BANSWARA",
     "contactNumber": "9784995400",
     "birthday": "08-18"
@@ -546,7 +540,7 @@
   {
     "memberName": "VIPRA DOSI",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "DISTRICT HQ, RAJASTHAN SC & ST FINANCE & DEVELOPMENT CO-OPERATIVE CORPORATION LTD.",
+    "office": "DTO, TRANSPORT AND ROAD SAFETY DEPARTMENT",
     "location": "BANSWARA",
     "contactNumber": "9352912596",
     "birthday": "10-24"
@@ -595,7 +589,7 @@
     "memberName": "YOVAN DOSI",
     "designation": "INFORMATICS ASSISTANT",
     "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
-    "location": "GARHI, BANSWARA",
+    "location": "BAGIDORA, BANSWARA",
     "contactNumber": "7014081115",
     "birthday": "04-13"
   },
@@ -610,8 +604,8 @@
   {
     "memberName": "SAGAR KHERAWAT",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "BCMO, MEDICAL & HEALTH DEPARTMENT",
-    "location": "KUSHALGARH, BANSWARA",
+    "office": "CYBER POLICE STATION, S.P. OFFICE, POLICE DEPARTMENT",
+    "location": "BANSWARA, BANSWARA",
     "contactNumber": "8239442181",
     "birthday": "02-28"
   },
@@ -626,8 +620,8 @@
   {
     "memberName": "SAMARPAN KOTHARI",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
-    "location": "BANSWARA, BANSWARA",
+    "office": "REVENUE TEHSIL",
+    "location": "KUSHALGARH, BANSWARA",
     "contactNumber": "8107792765",
     "birthday": "05-08"
   },
@@ -643,7 +637,7 @@
     "memberName": "PRAMOD YADAV",
     "designation": "INFORMATICS ASSISTANT",
     "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
-    "location": "BANSWARA, BANSWARA",
+    "location": "GARHI, BANSWARA",
     "contactNumber": "9145829075",
     "birthday": "06-21"
   },
@@ -675,7 +669,7 @@
     "memberName": "TEERTH JAIN",
     "designation": "INFORMATICS ASSISTANT",
     "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
-    "location": "BAGIDORA, BANSWARA",
+    "location": "BANSWARA, BANSWARA",
     "contactNumber": "9468685599",
     "birthday": "04-21"
   },
@@ -770,8 +764,8 @@
   {
     "memberName": "YASHIL VYAS",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "REVENUE TEHSIL",
-    "location": "KUSHALGARH, BANSWARA",
+    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
+    "location": "BANSWARA, BANSWARA",
     "contactNumber": "7976487028",
     "birthday": "01-24"
   },
@@ -803,7 +797,7 @@
     "memberName": "DIKSHA JAIN",
     "designation": "INFORMATICS ASSISTANT",
     "office": "SDO, REVENUE DEPARTMENT",
-    "location": "SAJJANGARH, BANSWARA",
+    "location": "BAGIDORA, BANSWARA",
     "contactNumber": "9079066942",
     "birthday": "10-23"
   },
@@ -858,8 +852,8 @@
   {
     "memberName": "DEEKSHA PATHAK",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "BCMO, MEDICAL & HEALTH DEPARTMENT",
-    "location": "ANANDPURI, BANSWARA",
+    "office": "DISTRICT INFORMATION & PUBLIC RELATION OFFICE, INFORMATION & PUBLIC RELATION DEPARTMENT",
+    "location": "BANSWARA",
     "contactNumber": "8619291097",
     "birthday": "09-21"
   },
@@ -922,8 +916,8 @@
   {
     "memberName": "NIKUNJ MAHODIYA",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "SOCIAL SECURITY OFFICER, SOCIAL JUSTICE & EMPOWERMENT DEPARTMENT",
-    "location": "ANANDPURI, BANSWARA",
+    "office": "JOINT DIRECTOR (EXTENSION) ZILA PARISHAD, AGRICULTURE DEPARTMENT",
+    "location": "BANSWARA",
     "contactNumber": "9529939711",
     "birthday": "12-22"
   },
@@ -970,8 +964,8 @@
   {
     "memberName": "KAPIL DEVDA",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "CYBER POLICE STATION, S.P. OFFICE, POLICE DEPARTMENT",
-    "location": "BANSWARA",
+    "office": "BCMO, MEDICAL & HEALTH DEPARTMENT",
+    "location": "KUSHALGARH, BANSWARA",
     "contactNumber": "9983201674",
     "birthday": "12-15"
   },
@@ -994,8 +988,8 @@
   {
     "memberName": "MUKUL BARIA",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "SDO, REVENUE DEPARTMENT",
-    "location": "GHATOL, BANSWARA",
+    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
+    "location": "CHHOTI SARWA, BANSWARA",
     "contactNumber": "9521350039",
     "birthday": "08-04"
   },
@@ -1098,8 +1092,8 @@
   {
     "memberName": "KAMLESH KUMAR SARPOTA",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "DISTRICT INFORMATION & PUBLIC RELATION OFFICE, INFORMATION & PUBLIC RELATION DEPARTMENT",
-    "location": "BANSWARA",
+    "office": "BCMO, MEDICAL & HEALTH DEPARTMENT",
+    "location": "ANANDPURI, BANSWARA",
     "contactNumber": "7023400676",
     "birthday": "09-06"
   },
@@ -1114,8 +1108,8 @@
   {
     "memberName": "ARVIND DAMOR",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "SOCIAL SECURITY OFFICER, SOCIAL JUSTICE & EMPOWERMENT DEPARTMENT",
-    "location": "GARHI, BANSWARA",
+    "office": "KRISHI UPAJ MANDI SAMITI, AGRICULTURE MARKETING DEPARTMENT (KARISHI UPAJ MANDI SAMITI)",
+    "location": "BANSWARA",
     "contactNumber": "8094842233",
     "birthday": "06-10"
   },
@@ -1138,8 +1132,8 @@
   {
     "memberName": "DEVILAL SARPOTA",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "JOINT DIRECTOR (EXTENSION) ZILA PARISHAD, AGRICULTURE DEPARTMENT",
-    "location": "BANSWARA",
+    "office": "SOCIAL SECURITY OFFICER, SOCIAL JUSTICE & EMPOWERMENT DEPARTMENT",
+    "location": "ANANDPURI, BANSWARA",
     "contactNumber": "8094692711",
     "birthday": "03-15"
   },
@@ -1202,8 +1196,8 @@
   {
     "memberName": "SAROJ JOSHI",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "KRISHI UPAJ MANDI SAMITI, AGRICULTURE MARKETING DEPARTMENT (KARISHI UPAJ MANDI SAMITI)",
-    "location": "BANSWARA",
+    "office": "SOCIAL SECURITY OFFICER, SOCIAL JUSTICE & EMPOWERMENT DEPARTMENT",
+    "location": "GARHI, BANSWARA",
     "contactNumber": "8852063887",
     "birthday": "02-05"
   },
@@ -1271,14 +1265,7 @@
     "contactNumber": "7728986740",
     "birthday": "02-20"
   },
-  {
-    "memberName": "PRAJWAL ROAT",
-    "designation": "INFORMATICS ASSISTANT",
-    "office": "TREASURIES & ACCOUNTS DEPARTMENT",
-    "location": "BANSWARA",
-    "contactNumber": "9079618226",
-    "birthday": "04-20"
-  },
+
   {
     "memberName": "PREM NARAYAN MEENA",
     "designation": "INFORMATICS ASSISTANT",
@@ -1302,6 +1289,14 @@
     "location": "BAGIDORA, BANSWARA",
     "contactNumber": "7425033120",
     "birthday": "03-24"
+  },
+  {
+    "memberName": "CHETNA MAIDA",
+    "designation": "INFORMATICS ASSISTANT",
+    "office": "BCMO, MEDICAL & HEALTH DEPARTMENT",
+    "location": "TALWARA, BANSWARA",
+    "contactNumber": "7791814928",
+    "birthday": "05-01"
   },
   {
     "memberName": "AJEET KUMAR DAMOR",
@@ -1338,8 +1333,8 @@
   {
     "memberName": "REENA KUMARI KATARA",
     "designation": "INFORMATICS ASSISTANT",
-    "office": "PANCHAYAT SAMITI, DOIT&C-PS OFFICE",
-    "location": "CHHOTI SARWA, BANSWARA",
+    "office": "SDO, REVENUE DEPARTMENT",
+    "location": "GHATOL, BANSWARA",
     "contactNumber": "8955093894",
     "birthday": "06-05"
   },
