@@ -1515,32 +1515,7 @@
     }
 
 
-    /* Social Media Icons */
 
-    .social-icons {
-  margin-top: 20px;
-  display: flex;
-  gap: 12px;
-}
-
-.social-icons a {
-  width: 42px;
-  height: 42px;
-  border: 1px solid rgba(255,255,255,0.3);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.social-icons a:hover {
-  background: white;
-  color: #2f6f9f;
-  transform: translateY(-3px);
-}
   
 
 
@@ -2857,3 +2832,61 @@
 
 }
 
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.social-icons a {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+
+  font-size: 21px;
+  color: #fff;
+
+  transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.1);
+}
+
+/* Facebook */
+.social-icons .facebook {
+  background: #4267B2;
+}
+
+/* Instagram */
+.social-icons .instagram {
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+}
+
+/* X */
+.social-icons .x-twitter {
+  background: #000;
+}
+
+/* WhatsApp */
+.social-icons .whatsapp {
+  background: #25D366;
+}
+
+/* YouTube */
+.social-icons .youtube {
+  background: #FF0000;
+}
