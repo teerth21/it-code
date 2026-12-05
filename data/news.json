@@ -38,5 +38,140 @@
   "date": "2025-12-17",
   "description": "Requesting arrangements for operation of video conferencing through Rajasthan/RajNET engineers or others on 21.12.2025, as district IT personnel will be participating in the District Level IT Connect–2025 conference.",
   "pdf": "Uploads/PDF/SA Sir for VC Help.pdf"
-}
+},
+
+ {
+    "id": 6,
+    "title": "Office Order Regarding No Objection Certificate (NOC) for Competitive Examinations",
+    "category": "Circulars",
+    "date": "2021-03-08",
+    "description": "Regarding exemption of DoIT&C officers and employees from obtaining a No Objection Certificate for appearing in competitive examinations conducted by UPSC, RPSC and other Central/State Government organisations.",
+    "pdf": "Uploads/PDF/no_need_of_NOC.pdf"
+  },
+  {
+    "id": 7,
+    "title": "Instructions Regarding Duties of Information Assistants",
+    "category": "Circulars",
+    "date": "2017-11-23",
+    "description": "Government instructions regarding the duties and deployment of Information Assistants in district and block offices, with emphasis on departmental e-governance projects.",
+    "pdf": "Uploads/PDF/Regarding work alloted to informatics assistant.pdf"
+  },
+  {
+    "id": 8,
+    "title": "Instructions Regarding Assignment of Work to Departmental Technical Employees",
+    "category": "Circulars",
+    "date": "2021-02-15",
+    "description": "Regarding assignment of departmental e-governance project work to technical employees posted in district and Panchayat Samiti offices, and avoiding their deployment for unrelated work.",
+    "pdf": "Uploads/PDF/Departmental_Work_Notice.pdf"
+  },
+  {
+    "id": 9,
+    "title": "RGHS Subscription Rates for Rajasthan Government Employees",
+    "category": "Circulars",
+    "date": "2022-04-01",
+    "description": "Details of monthly subscription rates under the Rajasthan Government Health Scheme Fund (RGHSF), including revised rates effective from 1 April 2022.",
+    "pdf": "Uploads/PDF/RGHSF_DEDUCTION_SLAB_FOR_RAJASTHAN_GOVERNMENT_EMPLOYEES.pdf"
+  },
+  {
+    "id": 10,
+    "title": "Rajasthan Travelling Allowance (TA) Rules",
+    "category": "Circulars",
+    "date": "2016-12-14",
+    "description": "Compilation of Rajasthan Travelling Allowance Rules, 1971, updated up to 14 December 2016, covering tour, transfer and other travelling allowance provisions.",
+    "pdf": "Uploads/PDF/TA_Rules.pdf"
+  },
+  {
+    "id": 11,
+    "title": "Conveyance Allowance for Eligible Government Employees",
+    "category": "Circulars",
+    "date": "2022-05-30",
+    "description": "Finance Department order revising conveyance allowance for blind, deaf and dumb, and orthopedically handicapped government servants to 6% of basic pay, subject to a maximum of ₹1,200 per month, effective from 1 April 2022.",
+    "pdf": "Uploads/PDF/Conveyance Allowance to Orthopedically Handicapped Government Servants.pdf"
+  },
+  {
+    "id": 12,
+    "title": "Clarification Regarding Two-Child Norm in Rajasthan Government Service",
+    "category": "Circulars",
+    "date": "2018-10-05",
+    "description": "Personnel Department clarification regarding the applicability of the two-child provision under the Rajasthan Civil Services (Conduct) Rules, 1971, and its effect on promotions.",
+    "pdf": "Uploads/PDF/Clearification About More Than Two Child In State Government Service.pdf"
+  },
+
+  {
+    "id": 13,
+    "title": "Memorandum for Creation of IT Cadre Posts in Revenue Department",
+    "category": "Memorandums",
+    "date": "2026-02-12",
+    "description": "Request for creation of new IT Cadre posts in various offices of the Revenue Department, Banswara, including District Collector, Revenue Courts, Sub-Divisional Offices and Tehsil Offices.",
+    "pdf": "Uploads/PDF/11, gyapn for post creation in revenue department 12 Feb 2026.pdf"
+  },
+  {
+    "id": 14,
+    "title": "Request for Creation of IT Cadre Posts in Government Medical College, Banswara",
+    "category": "Memorandums",
+    "date": "2026-10-07",
+    "description": "Proposal for creation and strengthening of IT Cadre posts at Government Medical College and Associated Hospital, Banswara, to support digital healthcare systems, government portals and institutional IT operations.",
+    "pdf": "Uploads/PDF/Post Creation in Medical College Banswara.pdf"
+  },
+  {
+    "id": 15,
+    "title": "Memorandum for Creation of IT Cadre Posts in Water Resources Department",
+    "category": "Memorandums",
+    "date": "2026-12-03",
+    "description": "Request for creation of IT Cadre posts in various offices under the Water Resources Department, Banswara, including the Chief Engineer, Superintending Engineers and Executive Engineers, to support departmental portals and digital operations.",
+    "pdf": "Uploads/PDF/Regarding Post Creation in PHED Department.pdf"
+  },
+
+  {
+    "id": 16,
+    "title": "Tree Plantation Drive at District Collectorate Campus",
+    "category": "Events",
+    "date": "2025-07-10",
+    "description": "Under the Hariyalo Rajasthan initiative, employees participated in a tree plantation drive at the Collectorate campus and pledged to take care of the planted trees.",
+    "pdf": "Uploads/PDF/podharopan.pdf"
+  },
+  {
+    "id": 17,
+    "title": "Request for Creation of IT Cadre Posts in Food and Civil Supplies Department",
+    "category": "Memorandums",
+    "date": "2026-10-07",
+    "description": "Proposal for creation of Assistant Programmer posts in the District Supply Office, Banswara, to support departmental portals and digital initiatives.",
+    "pdf": "Uploads/PDF/Rasad Vibhag.pdf"
+  },
+  {
+    "id": 18,
+    "title": "Request for Creation of IT Cadre Posts in Banswara Municipal Council",
+    "category": "Memorandums",
+    "date": "2026-10-06",
+    "description": "Proposal for creation of IT Cadre posts in Nagar Parishad Banswara to support municipal e-governance services and digital operations.",
+    "pdf": "Uploads/PDF/Nagar parishad.pdf"
+  },
+
+  {
+    "id": 19,
+    "title": "Request for Creation of IT Cadre Posts in Sajjangarh Panchayat Samiti",
+    "category": "Memorandums",
+    "date": "2025-05-19",
+    "description": "Proposal forwarded by the Development Officer, Panchayat Samiti Sajjangarh, for creation of IT Cadre posts at Panchayat Samiti and Gram Panchayat levels to strengthen e-Governance and departmental digital services.",
+    "pdf": "Uploads/PDF/Block Sajjangarh Gyapan forwarding.pdf"
+  },
+  {
+    "id": 20,
+    "title": "Memorandum for Creation of IT Cadre Posts in Garhi Panchayat Samiti",
+    "category": "Memorandums",
+    "date": "2025-05-16",
+    "description": "Request for creation of IT Cadre posts in Panchayat Samiti Garhi to support e-Governance initiatives, digital projects and IT-related work across Panchayati Raj institutions.",
+    "pdf": "Uploads/PDF/Scan_20250519.pdf"
+  },
+  {
+    "id": 21,
+    "title": "Request for Creation of IT Cadre Posts in Banswara Panchayat Samiti",
+    "category": "Memorandums",
+    "date": "2025-05-19",
+    "description": "Proposal for creation of Programmer, Assistant Programmer and Informatics Assistant posts at Panchayat Samiti Banswara and IT support posts across 42 Gram Panchayats to strengthen digital governance and technical support.",
+    "pdf": "Uploads/PDF/New Doc 05-19-2025 12.22.pdf"
+  }
+
+
+
 ]
