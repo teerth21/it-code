@@ -1,6 +1,92 @@
 [
+
+
+ {
+  "id": 1,
+  "title": "Blood Donation Camp",
+  "description": "IT Union members participated in a blood donation camp.",
+  "images": [
+    "Uploads/Images/Gallery/Blood Donation Camp/6.jpeg",
+    "Uploads/Images/Gallery/Blood Donation Camp/7.jpeg",
+    "Uploads/Images/Gallery/Blood Donation Camp/8.jpeg",
+    "Uploads/Images/Gallery/Blood Donation Camp/9.jpeg",
+    "Uploads/Images/Gallery/Blood Donation Camp/10.jpeg",
+    "Uploads/Images/Gallery/Blood Donation Camp/11.jpeg",
+    "Uploads/Images/Gallery/Blood Donation Camp/12.jpeg"
+  ]
+},
+
+{
+  "id": 2,
+  "title": "Water Resources Department",
+  "description": "Demand for creation of IT Cadre posts in the Water Resources Department, Banswara.",
+  "images": ["Uploads/Images/Gallery/PHED/1.jpeg"]
+},
+
+{
+  "id": 3,
+  "title": "Government Medical College",
+  "description": "Demand for creation of IT Cadre posts in Government Medical College, Banswara.",
+  "images": [
+    "Uploads/Images/Gallery/Medical/1.jpeg",
+    "Uploads/Images/Gallery/Medical/2.jpeg",
+    "Uploads/Images/Gallery/Medical/3.jpeg"
+  ]
+},
+
+{
+  "id": 4,
+  "title": "Food and Civil Supplies Department",
+  "description": "Demand for Assistant Programmer posts in the District Supply Office, Banswara.",
+  "images": [
+    "Uploads/Images/Gallery/Rasad Vibhag/1.jpeg",
+    "Uploads/Images/Gallery/Rasad Vibhag/2.jpeg",
+    "Uploads/Images/Gallery/Rasad Vibhag/3.jpeg"
+  ]
+},
+
+{
+  "id": 5,
+  "title": "Nagar Parishad",
+  "description": "Demand for creation of IT Cadre posts in Nagar Parishad Banswara.",
+  "images": [
+    "Uploads/Images/Gallery/Nagar Parishad/1.jpeg",
+    "Uploads/Images/Gallery/Nagar Parishad/2.jpeg",
+    "Uploads/Images/Gallery/Nagar Parishad/3.jpeg",
+    "Uploads/Images/Gallery/Nagar Parishad/4.jpeg"
+  ]
+},
+
+
+{
+  "id": 6,
+  "title": "Revenue Department",
+  "description": "Demand for creation of IT Cadre posts in various Revenue Department offices, Banswara.",
+  "images": [
+    "Uploads/Images/Gallery/Revenue department/1.jpeg",
+    "Uploads/Images/Gallery/Revenue department/2.jpeg",
+    "Uploads/Images/Gallery/Revenue department/3.jpeg"
+  ]
+},
+
+{
+  "id": 7,
+  "title": "Holi Milan 2026",
+  "description": "IT Union members celebrated Holi with enthusiasm and joy.",
+  "images": [
+    "Uploads/Images/Gallery/Holi Milan/1.jpeg",
+    "Uploads/Images/Gallery/Holi Milan/2.jpeg",
+    "Uploads/Images/Gallery/Holi Milan/3.jpeg",
+    "Uploads/Images/Gallery/Holi Milan/4.jpeg",
+    "Uploads/Images/Gallery/Holi Milan/5.jpeg",
+    "Uploads/Images/Gallery/Holi Milan/6.jpeg",
+    "Uploads/Images/Gallery/Holi Milan/7.jpeg"
+  ]
+},
+
+
   {
-    "id": 1,
+    "id": 8,
     "title": "IT Connect Banswara 2025",
     "description": "Members participating in the Annual General Meeting of IT Union Banswara.",
  "images": [
@@ -39,7 +125,75 @@
 
 
   {
-    "id": 2,
+  "id": 9,
+  "title": "IT Union Function Invitation",
+  "description": "Invitation extended to dignitaries and officials to attend the IT Union function.",
+  "images": [
+    "Uploads/Images/Gallery/Invitation to attend It union function/1.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/2.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/3.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/4.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/5.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/6.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/7.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/8.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/9.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/10.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/11.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/12.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/13.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/14.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/15.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/16.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/17.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/18.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/19.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/20.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/21.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/22.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/23.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/24.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/25.jpeg",
+    "Uploads/Images/Gallery/Invitation to attend It union function/26.jpeg"
+  ]
+},
+
+
+
+{
+  "id": 10,
+  "title": "Annual Sports Day",
+  "description": "IT Union members participated in the Annual Sports Day celebrations.",
+  "images": [
+    "Uploads/Images/Gallery/Sports Day/1.jpeg",
+    "Uploads/Images/Gallery/Sports Day/2.jpeg",
+    "Uploads/Images/Gallery/Sports Day/3.jpeg",
+    "Uploads/Images/Gallery/Sports Day/4.jpeg",
+    "Uploads/Images/Gallery/Sports Day/5.jpeg",
+    "Uploads/Images/Gallery/Sports Day/6.jpeg",
+    "Uploads/Images/Gallery/Sports Day/7.jpeg",
+    "Uploads/Images/Gallery/Sports Day/8.jpeg",
+    "Uploads/Images/Gallery/Sports Day/9.jpeg",
+    "Uploads/Images/Gallery/Sports Day/10.jpeg",
+    "Uploads/Images/Gallery/Sports Day/11.jpeg",
+    "Uploads/Images/Gallery/Sports Day/12.jpeg",
+    "Uploads/Images/Gallery/Sports Day/13.jpeg",
+    "Uploads/Images/Gallery/Sports Day/14.jpeg",
+    "Uploads/Images/Gallery/Sports Day/15.jpeg",
+    "Uploads/Images/Gallery/Sports Day/16.jpeg",
+    "Uploads/Images/Gallery/Sports Day/17.jpeg",
+    "Uploads/Images/Gallery/Sports Day/18.jpeg",
+    "Uploads/Images/Gallery/Sports Day/19.jpeg",
+    "Uploads/Images/Gallery/Sports Day/20.jpeg",
+    "Uploads/Images/Gallery/Sports Day/21.jpeg"
+  ]
+},
+
+
+
+
+  {
+    "id": 11,
     "title": "Weekly Cricket match",
     "description": "Weekly friendly match at the college ground",
     "images": [
@@ -51,9 +205,9 @@
   },
 
   {
-    "id": 3,
+    "id": 12,
     "title": "IPL",
-    "description": "IPL",
+  "description": "IT Union members attended the IPL match at Ahmedabad Stadium.",
     "images": [
      "Uploads/Images/Gallery/IPL/1.jpg",
 "Uploads/Images/Gallery/IPL/2.jpg",
@@ -70,9 +224,9 @@
     ]
   },
   {
-    "id": 4,
+    "id": 13,
     "title": "Bhilwada",
-    "description": "Bhilwada",
+    "description": "Bhilwada IT Union Function",
     "images": [
      "Uploads/Images/Gallery/Bhilwada/Bhilwada_1.jpeg",
 "Uploads/Images/Gallery/Bhilwada/Bhilwada_2.jpeg",
@@ -86,9 +240,9 @@
 
 
    {
-    "id": 5,
+    "id": 14,
     "title": "Churu",
-    "description": "Churu",
+    "description": "Churu IT Union Function",
     "images": [
      "Uploads/Images/Gallery/Churu/Churu_1.jpeg",
 "Uploads/Images/Gallery/Churu/Churu_2.jpeg",
@@ -105,7 +259,7 @@
 
 
      {
-    "id": 6,
+    "id": 15,
     "title": "Gyapan to Collector Sir",
     "description": "Gyapan to Collector Sir",
     "images": [
@@ -126,9 +280,9 @@
   },
 
     {
-    "id": 7,
+    "id": 16,
     "title": "Pratapgarh",
-    "description": "Pratapgarh",
+    "description": "Pratapgarh IT Union Function",
     "images": [
           "Uploads/Images/Gallery/Pratapgarh/1.jpg",
 "Uploads/Images/Gallery/Pratapgarh/2.jpg",
@@ -142,8 +296,8 @@
   },
 
     {
-    "id": 8,
-    "title": "Udaipur Sambhag level get together",
+    "id": 17,
+    "title": "Udaipur",
     "description": "Udaipur Sambhag level get together",
     "images": [
       "Uploads/Images/Gallery/Sambhag level get together - Udaipur/1.jpg",
@@ -163,9 +317,9 @@
   },
 
     {
-    "id": 9,
+    "id": 18,
     "title": "Sikar",
-    "description": "Sikar",
+    "description": "Sikar IT Union Function",
     "images": ["Uploads/Images/Gallery/Sikar/1.jpeg",
 "Uploads/Images/Gallery/Sikar/2.jpeg",
 "Uploads/Images/Gallery/Sikar/3.jpeg",
@@ -180,9 +334,9 @@
   },
 
     {
-    "id": 10,
+    "id": 19,
     "title": "Wada Khilafi",
-    "description": "Wada Khilafi",
+    "description": "Protest against the authorities' failure to fulfil their accepted commitments",
     "images": ["Uploads/Images/Gallery/Wada Khilafi/6.jpeg",
 "Uploads/Images/Gallery/Wada Khilafi/1.jpeg",
 "Uploads/Images/Gallery/Wada Khilafi/3.jpeg",
