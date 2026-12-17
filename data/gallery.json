@@ -1,8 +1,25 @@
 [
 
-
- {
+{
   "id": 1,
+  "title": "Website Inauguration",
+  "description": "Inauguration of the official IT Union Banswara website.",
+  "images": [
+    "Uploads/Images/Gallery/Website Innaugration/1.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/2.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/3.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/4.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/5.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/6.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/7.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/8.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/9.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/10.jpeg",
+    "Uploads/Images/Gallery/Website Innaugration/11.jpeg"
+  ]
+},
+ {
+  "id": 2,
   "title": "Blood Donation Camp",
   "description": "IT Union members participated in a blood donation camp.",
   "images": [
@@ -17,14 +34,14 @@
 },
 
 {
-  "id": 2,
+  "id": 3,
   "title": "Water Resources Department",
   "description": "Demand for creation of IT Cadre posts in the Water Resources Department, Banswara.",
   "images": ["Uploads/Images/Gallery/PHED/1.jpeg"]
 },
 
 {
-  "id": 3,
+  "id": 4,
   "title": "Government Medical College",
   "description": "Demand for creation of IT Cadre posts in Government Medical College, Banswara.",
   "images": [
@@ -35,7 +52,7 @@
 },
 
 {
-  "id": 4,
+  "id": 5,
   "title": "Food and Civil Supplies Department",
   "description": "Demand for Assistant Programmer posts in the District Supply Office, Banswara.",
   "images": [
@@ -46,7 +63,7 @@
 },
 
 {
-  "id": 5,
+  "id": 6,
   "title": "Nagar Parishad",
   "description": "Demand for creation of IT Cadre posts in Nagar Parishad Banswara.",
   "images": [
@@ -59,7 +76,7 @@
 
 
 {
-  "id": 6,
+  "id": 7,
   "title": "Revenue Department",
   "description": "Demand for creation of IT Cadre posts in various Revenue Department offices, Banswara.",
   "images": [
@@ -70,7 +87,7 @@
 },
 
 {
-  "id": 7,
+  "id": 8,
   "title": "Holi Milan 2026",
   "description": "IT Union members celebrated Holi with enthusiasm and joy.",
   "images": [
@@ -86,7 +103,7 @@
 
 
   {
-    "id": 8,
+    "id": 9,
     "title": "IT Connect Banswara 2025",
     "description": "Members participating in the Annual General Meeting of IT Union Banswara.",
  "images": [
@@ -125,7 +142,7 @@
 
 
   {
-  "id": 9,
+  "id": 10,
   "title": "IT Union Function Invitation",
   "description": "Invitation extended to dignitaries and officials to attend the IT Union function.",
   "images": [
@@ -161,7 +178,7 @@
 
 
 {
-  "id": 10,
+  "id": 11,
   "title": "Annual Sports Day",
   "description": "IT Union members participated in the Annual Sports Day celebrations.",
   "images": [
@@ -193,7 +210,7 @@
 
 
   {
-    "id": 11,
+    "id": 12,
     "title": "Weekly Cricket match",
     "description": "Weekly friendly match at the college ground",
     "images": [
@@ -205,7 +222,7 @@
   },
 
   {
-    "id": 12,
+    "id": 13,
     "title": "IPL",
   "description": "IT Union members attended the IPL match at Ahmedabad Stadium.",
     "images": [
@@ -224,7 +241,7 @@
     ]
   },
   {
-    "id": 13,
+    "id": 14,
     "title": "Bhilwada",
     "description": "Bhilwada IT Union Function",
     "images": [
@@ -240,7 +257,7 @@
 
 
    {
-    "id": 14,
+    "id": 15,
     "title": "Churu",
     "description": "Churu IT Union Function",
     "images": [
@@ -259,7 +276,7 @@
 
 
      {
-    "id": 15,
+    "id": 16,
     "title": "Gyapan to Collector Sir",
     "description": "Gyapan to Collector Sir",
     "images": [
@@ -280,7 +297,7 @@
   },
 
     {
-    "id": 16,
+    "id": 17,
     "title": "Pratapgarh",
     "description": "Pratapgarh IT Union Function",
     "images": [
@@ -296,7 +313,7 @@
   },
 
     {
-    "id": 17,
+    "id": 18,
     "title": "Udaipur",
     "description": "Udaipur Sambhag level get together",
     "images": [
@@ -317,7 +334,7 @@
   },
 
     {
-    "id": 18,
+    "id": 19,
     "title": "Sikar",
     "description": "Sikar IT Union Function",
     "images": ["Uploads/Images/Gallery/Sikar/1.jpeg",
@@ -334,7 +351,7 @@
   },
 
     {
-    "id": 19,
+    "id": 20,
     "title": "Wada Khilafi",
     "description": "Protest against the authorities' failure to fulfil their accepted commitments",
     "images": ["Uploads/Images/Gallery/Wada Khilafi/6.jpeg",
